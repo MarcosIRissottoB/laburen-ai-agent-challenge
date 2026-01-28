@@ -1,0 +1,12 @@
+name = "laburen-mcp-worker"
+type = "javascript"
+
+account_id = "${WORKER_ACCOUNT_ID}"
+workers_dev = true
+
+compatibility_date = "${WORKER_COMPATIBILITY_DATE}"
+
+[[d1_databases]]
+binding = "${D1_BINDING}"
+database_name = "${D1_DATABASE_NAME}"
+database_id = "${D1_DATABASE_ID}"

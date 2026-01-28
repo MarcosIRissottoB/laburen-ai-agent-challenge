@@ -1,0 +1,40 @@
+{
+  "name": "laburen-ai-agent-challenge",
+  "version": "1.0.0",
+  "description": "Repositorio Laburen AI Sales Agent + MCP",
+  "private": true,
+  "scripts": {
+    "start:mcp": "ts-node src/mcp/index.ts",
+    "start:agent": "ts-node src/agent/index.ts",
+    "dev:mcp": "nodemon --watch src/mcp --ext ts --exec \"ts-node src/mcp/index.ts\"",
+    "dev:agent": "nodemon --watch src/agent --ext ts --exec \"ts-node src/agent/index.ts\"",
+    "build": "tsc",
+    "start": "node dist/src/mcp/index.js",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "type-check": "tsc --noEmit",
+    "worker:dev": "cd workers && npm run dev",
+    "worker:test": "cd workers && npm test",
+    "worker:deploy": "cd workers && npm run deploy"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "zod": "^3.23.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/node": "^20.4.2",
+    "@typescript-eslint/eslint-plugin": "^8.54.0",
+    "@typescript-eslint/parser": "^8.54.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "nodemon": "^2.0.22",
+    "prettier": "^3.8.1",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.1.6",
+    "typescript-eslint": "^8.54.0"
+  }
+}

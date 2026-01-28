@@ -1,0 +1,87 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+**/dist/
+**/build/
+
+# TypeScript build outputs
+*.tsbuildinfo
+**/*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+**/.env.local
+**/.env.*.local
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+**/.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+**/*.log
+
+# Testing
+coverage/
+.nyc_output/
+**/coverage/
+**/.nyc_output/
+
+# Temporary files and folders
+tmp/
+temp/
+*.tmp
+*.temp
+**/tmp*/
+**/temp*/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Cursor specific
+.cursor/
+
+# Wrangler (Cloudflare Workers)
+.wrangler/
+**/.wrangler/
+wrangler.toml.local
+
+# Package manager lock files (opcional - descomentar si no quieres versionarlos)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Optional: Keep example env files
+!.env.example
+!**/.env.example
+
+# Seed data
+workers/seed/*.xlsx
+workers/seed/*.csv
+workers/seed/*.json
+seed.sql
