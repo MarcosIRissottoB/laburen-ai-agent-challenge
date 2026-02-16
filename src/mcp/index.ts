@@ -2,6 +2,7 @@ import express, { NextFunction, Request, Response } from "express";
 import cors from "cors";
 import { productRoutes } from "./controllers/products";
 import { cartRoutes } from "./controllers/carts";
+import { userRoutes } from "./controllers/users";
 import { handoffRoutes } from "./controllers/handoff";
 
 const app = express();
@@ -10,6 +11,7 @@ app.use(express.json());
 
 app.use("/mcp/products", productRoutes);
 app.use("/mcp/cart", cartRoutes);
+app.use("/mcp/users", userRoutes);
 app.use("/mcp", handoffRoutes);
 
 app.get("/mcp/health", (req: Request, res: Response) => {
