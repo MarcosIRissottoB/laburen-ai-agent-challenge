@@ -100,7 +100,7 @@ function matchPhrases(text: string, phrases: string[]): boolean {
   return false;
 }
 
-const ID_PATTERN = /(?:p\d+|prod[_\-]?\w+)/gi;
+const ID_PATTERN = /(?:p\d+|prod[_-]?\w+)/gi;
 const NUM_PATTERN = /\b(\d+)\s*(?:unidades?|u\.?|cantidad)?\b/i;
 
 function extractProductId(text: string): string | undefined {
